@@ -1,0 +1,9 @@
+# Video-Watch V1 — Python dependencies.
+# Pinned to the versions the pipeline was built and tested against
+# (2026-11-25, this desk's VM). faster-whisper brings ctranslate2 and
+# av along; yt-dlp is the acquisition seat; numpy feeds the model a
+# decoded WAV directly (the venv's PyAV rejects faster-whisper's own
+# decode path, so PyAV is never in the audio path — see GATES.md).
+faster-whisper==1.2.1
+yt-dlp==2026.10.26
+numpy>=2
